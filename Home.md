@@ -25,13 +25,13 @@ You can use this feature to add new pages, by creating a link to a page that doe
 
 ## Gaming Pages
 
-* [[Magic: The Gathering|magic-the-gathering]]
-* [[Table Top RPGs|table-top-rpgs]]
+* [[Magic: The Gathering]]
+* [[Table Top RPGs]]
 * [[Board Games]]
 
 ## Resources
 * [[Shops]]
-* [[Eating Out|eating-out]]
+* [[Eating Out]]
 * [[Recipes]]
 * [[Tech Hub]]
 * [[Books]]
