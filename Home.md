@@ -21,3 +21,17 @@ Internal links use a double square bracket, with an optional title:
 ```
 
 You can use this feature to add new pages, by creating a link to a page that doesn't exist yet.  After you save your changes, that will show up as a red link, and following it will put you into the editor for that page.  From there you can add whatever you want to.  There's also a new page button near the top right.
+
+
+## Gaming Pages
+
+* [[Magic: The Gathering|magic-the-gathering]]
+* [[Table Top RPGs|table-top-rpgs]]
+* [[Board Games]]
+
+## Resources
+* [[Shops]]
+* [[Eating Out|eating-out]]
+* [[Recipes]]
+* [[Tech Hub]]
+* [[Books]]
