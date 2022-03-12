@@ -19,7 +19,10 @@ Absolutely brutal with a lure effect.  Never dies to combat damage, probably doe
 Nacatl War-Pride {3}{G}{G}{G}
 Creature — Cat Warrior
 Nacatl War-Pride must be blocked by exactly one creature if able.
-Whenever Nacatl War-Pride attacks, create X tokens that are copies of Nacatl War-Pride and that are tapped and attacking, where X is the number of creatures defending player controls. Exile the tokens at the beginning of the next end step.
+Whenever Nacatl War-Pride attacks, create X tokens that are copies of Nacatl
+War-Pride and that are tapped and attacking, where X is the number of
+creatures defending player controls. Exile the tokens at the beginning of the
+next end step.
 3/3
 ```
 With a few cat buffs in play, this is bonkers.  Play with Cathar's Crusade (Shoutout to Ty for suggesting this combo to me)
@@ -28,7 +31,8 @@ With a few cat buffs in play, this is bonkers.  Play with Cathar's Crusade (Shou
 ```
 Cathars' Crusade {3}{W}{W}
 Enchantment
-Whenever a creature enters the battlefield under your control, put a +1/+1 counter on each creature you control.
+Whenever a creature enters the battlefield under your control, put a +1/+1 counter on each creature you
+control.
 ```
 
 seems good with token generators.
@@ -58,8 +62,11 @@ From the "can I just borrow your value engine?" file
 ```
 Proclamation of Rebirth {2}{W}
 Sorcery
-Return up to three target creature cards with mana value 1 or less from your graveyard to the battlefield.
-Forecast — {5}{W}, Reveal Proclamation of Rebirth from your hand: Return target creature card with mana value 1 or less from your graveyard to the battlefield. (Activate only during your upkeep and only once each turn.)
+Return up to three target creature cards with mana value 1 or less from your graveyard to the
+battlefield.
+Forecast — {5}{W}, Reveal Proclamation of Rebirth from your hand: Return
+target creature card with mana value 1 or less from your graveyard to the
+battlefield. (Activate only during your upkeep and only once each turn.)
 ```
 
 ### Generous Gift 
@@ -75,7 +82,8 @@ Removal wins games.  This eats any permanent, hard to go wrong with that.
 ```
 Condemn {W}
 Instant
-Put target attacking creature on the bottom of its owner's library. Its controller gains life equal to its toughness.
+Put target attacking creature on the bottom of its owner's library. Its controller gains life equal to
+its toughness.
 ```
 
 So-called "tuck removal" is pretty hard to work around.
@@ -84,7 +92,8 @@ So-called "tuck removal" is pretty hard to work around.
 ```
 Anointed Procession {3}{W}
 Enchantment
-If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.
+If an effect would create one or more tokens under your control, it creates twice that many of those
+tokens instead.
 ```
 
 ### Mystic Barrier $1
@@ -92,7 +101,8 @@ If an effect would create one or more tokens under your control, it creates twic
 Mystic Barrier {4}{W}
 Enchantment
 When Mystic Barrier enters the battlefield or at the beginning of your upkeep, choose left or right.
-Each player may attack only the nearest opponent in the last chosen direction and planeswalkers controlled by that opponent.
+Each player may attack only the nearest opponent in the last chosen direction and planeswalkers
+controlled by that opponent.
 ```
 
 ### Meltdown - Artifact removal
@@ -121,7 +131,8 @@ At the beginning of your precombat main phase, add {B} for each charge counter o
 ```
 Braid of Fire {1}{R}
 Enchantment
-Cumulative upkeep—Add {R}. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+Cumulative upkeep—Add {R}. (At the beginning of your upkeep, put an age counter on this permanent, then
+sacrifice it unless you pay its upkeep cost for each age counter on it.)
 ```
 ### Druids' Repository - Free Mana
 ```
@@ -140,14 +151,17 @@ Remove all counters from all permanents and exile all tokens.
 ```
 Eye of Singularity {3}{W}
 World Enchantment
-When Eye of Singularity enters the battlefield, destroy each permanent with the same name as another permanent, except for basic lands. They can't be regenerated.
-Whenever a permanent other than a basic land enters the battlefield, destroy all other permanents with that name. They can't be regenerated.
+When Eye of Singularity enters the battlefield, destroy each permanent with the same name as another
+permanent, except for basic lands. They can't be regenerated.
+Whenever a permanent other than a basic land enters the battlefield, destroy all other permanents with
+that name. They can't be regenerated.
 ```
 ### Echoing Truth - Token Removal
 ```
 Echoing Truth {1}{U}
 Instant
-Return target nonland permanent and all other permanents with the same name as that permanent to their owners' hands.
+Return target nonland permanent and all other permanents with the same name as that permanent to their
+owners' hands.
 ```
 ### Echoing Ruin - Token Removal (artifact only)
 ```
@@ -165,7 +179,9 @@ Target creature and all other creatures with the same name as that creature get 
 ```
 Elkin Lair {3}{R}
 World Enchantment
-At the beginning of each player's upkeep, that player exiles a card at random from their hand. The player may play that card this turn. At the beginning of the next end step, if the player hasn't played the card, they put it into their graveyard.
+At the beginning of each player's upkeep, that player exiles a card at random from their hand. The
+player may play that card this turn. At the beginning of the next end step, if the player hasn't played
+the card, they put it into their graveyard.
 ```
 Wrecks control decks, or anything that wants to play at instant speed.
 
@@ -173,8 +189,10 @@ Wrecks control decks, or anything that wants to play at instant speed.
 ```
 Spectral Deluge {4}{U}{U}
 Sorcery
-Return each creature your opponents control with toughness X or less to its owner's hand, where X is the number of Islands you control.
-Foretell {1}{U}{U} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)
+Return each creature your opponents control with toughness X or less to its owner's hand, where X is the
+number of Islands you control.
+Foretell {1}{U}{U} (During your turn, you may pay {2} and exile this card from your hand face down. Cast
+it on a later turn for its foretell cost.)
 ```
 ### Vanishing Verse - Removal
 ```
@@ -186,7 +204,8 @@ Exile target monocolored permanent.
 ```
 Zendikar Resurgent {5}{G}{G}
 Enchantment
-Whenever you tap a land for mana, add one mana of any type that land produced. (The types of mana are white, blue, black, red, green, and colorless.)
+Whenever you tap a land for mana, add one mana of any type that land produced. (The types of mana are
+white, blue, black, red, green, and colorless.)
 Whenever you cast a creature spell, draw a card.
 ```
 This is one of those cards that makes green bonkers.  It's expensive, but it just does everything.
@@ -231,7 +250,8 @@ Get anything back, then get anything back again.
 ```
 Eternal Witness {1}{G}{G}
 Creature — Human Shaman
-When Eternal Witness enters the battlefield, you may return target card from your graveyard to your hand.
+When Eternal Witness enters the battlefield, you may return target card from your graveyard to your
+hand.
 2/1
 ```
 
@@ -242,8 +262,10 @@ Get anything back, on a creature.  Effects on a creature are almost always bette
 ```
 Once and Future {3}{G}
 Instant
-Return target card from your graveyard to your hand. Put up to one other target card from your graveyard on top of your library. Exile Once and Future.
-Adamant — If at least three green mana was spent to cast this spell, instead return those cards to your hand and exile Once and Future.
+Return target card from your graveyard to your hand. Put up to one other target card from your graveyard
+on top of your library. Exile Once and Future.
+Adamant — If at least three green mana was spent to cast this spell, instead return those cards to your
+hand and exile Once and Future.
 ```
 
 Get any two things back.  In mono-green, I think this is better than Dryad's Revival, but in multi-color, Dryad's is probably better.
@@ -273,7 +295,8 @@ I know I suggested this the other day, but don't play this, there's way better o
 ```
 Arcane Denial {1}{U}
 Instant
-Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep.
+Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's
+upkeep.
 You draw a card at the beginning of the next turn's upkeep.
 ```
 
@@ -316,7 +339,8 @@ Fantastic full board defense.  Note that's all permanents, so everything on your
 ```
 Farseek {1}{G}
 Sorcery
-Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.
+Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped,
+then shuffle.
 ```
 
 Worth noting, this will find non-basics too
@@ -341,7 +365,8 @@ Search your library for a Forest card, put that card onto the battlefield, then 
 ```
 Warstorm Surge {5}{R}
 Enchantment
-Whenever a creature enters the battlefield under your control, it deals damage equal to its power to any target.
+Whenever a creature enters the battlefield under your control, it deals damage equal to its power to any
+target.
 ```
 This is a win-con for a lot of creature based strategies, and anything that does infinite ETBs.
 
@@ -361,7 +386,8 @@ general), but I especially like this one and Chaos Warp becaues they hit any per
 ```
 Chaos Warp {2}{R}
 Instant
-The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.
+The owner of target permanent shuffles it into their library, then reveals the top card of their
+library. If it's a permanent card, they put it onto the battlefield.
 ```
 
 Mono red should always run this because it deals with enchantments.  With green & blue, you have more options, but it's still really good
@@ -383,7 +409,8 @@ With enough +1/+1 counters, this is a one sided board wipe, for one red.  And th
 ```
 Curse of the Swine {X}{U}{U}
 Sorcery
-Exile X target creatures. For each creature exiled this way, its controller creates a 2/2 green Boar creature token.
+Exile X target creatures. For each creature exiled this way, its controller creates a 2/2 green Boar
+creature token.
 ```
 
 I love that this exiles.
@@ -394,7 +421,8 @@ I love that this exiles.
 Temur Battle Rage {1}{R}
 Instant
 Target creature gains double strike until end of turn.
-Ferocious — That creature also gains trample until end of turn if you control a creature with power 4 or greater.
+Ferocious — That creature also gains trample until end of turn if you control a creature with power 4 or
+greater.
 ```
 
 This is almost as good as Berserk, and Berserk is a $30 card.
@@ -416,7 +444,8 @@ but it's still kinda pricy.
 ```
 Paradise Druid {1}{G}
 Creature — Elf Druid
-Paradise Druid has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
+Paradise Druid has hexproof as long as it's untapped. (It can't be the target of spells or abilities
+your opponents control.)
 {T}: Add one mana of any color.
 2/1
 ```
@@ -444,7 +473,8 @@ Creature — Plant
 ```
 Ilysian Caryatid {1}{G}
 Creature — Plant
-{T}: Add one mana of any color. If you control a creature with power 4 or greater, add two mana of any one color instead.
+{T}: Add one mana of any color. If you control a creature with power 4 or greater, add two mana of any
+one color instead.
 1/1
 ```
 
@@ -453,7 +483,8 @@ Creature — Plant
 Rattleclaw Mystic {1}{G}
 Creature — Human Shaman
 {T}: Add {G}, {U}, or {R}.
-Morph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)
+Morph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its
+morph cost.)
 When Rattleclaw Mystic is turned face up, add {G}{U}{R}.
 2/1
 ```
@@ -501,7 +532,8 @@ Creature — Human Druid
 ```
 Incubation Druid {1}{G}
 Creature — Elf Druid
-{T}: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1 counter on it, add three mana of that type instead.
+{T}: Add one mana of any type that a land you control could produce. If Incubation Druid has a +1/+1
+counter on it, add three mana of that type instead.
 {3}{G}{G}: Adapt 3. (If this creature has no +1/+1 counters on it, put three +1/+1 counters on it.)
 0/2
 ```
@@ -530,7 +562,8 @@ Creature — Human Druid
 ```
 Sakura-Tribe Elder {1}{G}
 Creature — Snake Shaman
-Sacrifice Sakura-Tribe Elder: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.
+Sacrifice Sakura-Tribe Elder: Search your library for a basic land card, put that card onto the
+battlefield tapped, then shuffle.
 1/1
 ```
 Steve!  Simple and to the point.  If you have a way to get creatures back from the graveyard, this is extra nice.
@@ -563,7 +596,8 @@ anythings I found, so maybe this isn't even worth it?  OTOH, classic Doug Shuler
 ```
 Wood Elves {2}{G}
 Creature — Elf Scout
-When Wood Elves enters the battlefield, search your library for a Forest card, put that card onto the battlefield, then shuffle.
+When Wood Elves enters the battlefield, search your library for a Forest card, put that card onto the
+battlefield, then shuffle.
 1/1
 ```
 
@@ -576,7 +610,8 @@ below.
 Yavimaya Dryad {1}{G}{G}
 Creature — Dryad
 Forestwalk (This creature can't be blocked as long as defending player controls a Forest.)
-When Yavimaya Dryad enters the battlefield, you may search your library for a Forest card, put it onto the battlefield tapped under target player's control, then shuffle.
+When Yavimaya Dryad enters the battlefield, you may search your library for a Forest card, put it onto
+the battlefield tapped under target player's control, then shuffle.
 2/1
 ```
 
@@ -587,7 +622,8 @@ Again, it's not a basic forest.  But two green pips in the cost is a big downsid
 ```
 Fathom Mage {2}{G}{U}
 Creature — Human Wizard
-Evolve (Whenever a creature enters the battlefield under your control, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
+Evolve (Whenever a creature enters the battlefield under your control, if that creature has greater
+power or toughness than this creature, put a +1/+1 counter on this creature.)
 Whenever a +1/+1 counter is put on Fathom Mage, you may draw a card.
 1/1
 ```
@@ -613,8 +649,10 @@ draw, which is really good.  I wish this guy was legendary, he seems like he'd b
 ```
 Garruk's Uprising {2}{G}
 Enchantment
-When Garruk's Uprising enters the battlefield, if you control a creature with power 4 or greater, draw a card.
-Creatures you control have trample. (They can deal excess combat damage to the player or planeswalker they're attacking.)
+When Garruk's Uprising enters the battlefield, if you control a creature with power 4 or greater, draw a
+card.
+Creatures you control have trample. (They can deal excess combat damage to the player or planeswalker
+they're attacking.)
 Whenever a creature with power 4 or greater enters the battlefield under your control, draw a card.
 ```
 
@@ -624,7 +662,8 @@ Whenever a creature with power 4 or greater enters the battlefield under your co
 Temur Ascendancy {G}{U}{R}
 Enchantment
 Creatures you control have haste.
-Whenever a creature with power 4 or greater enters the battlefield under your control, you may draw a card.
+Whenever a creature with power 4 or greater enters the battlefield under your control, you may draw a
+card.
 ```
 
 
@@ -695,7 +734,8 @@ New card from Innistrad.  Seems good - draw cards until you're ready to swing, t
 ```
 Primal Empathy {1}{G}{U}
 Enchantment
-At the beginning of your upkeep, draw a card if you control a creature with the greatest power among creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.
+At the beginning of your upkeep, draw a card if you control a creature with the greatest power among
+creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.
 ```
 
 This looks pretty good from the "it's just going to sit there and add value" standpoint.
@@ -747,7 +787,8 @@ to be pretty significant in Animar too, which isn't true for my cats.
 ```
 Guardian Project {3}{G}
 Enchantment
-Whenever a nontoken creature enters the battlefield under your control, if it doesn't have the same name as another creature you control or a creature card in your graveyard, draw a card.
+Whenever a nontoken creature enters the battlefield under your control, if it doesn't have the same name
+as another creature you control or a creature card in your graveyard, draw a card.
 ```
 
 When people talk about "Simic value engines" this is what they mean.  Just sits there and draws you cards for something you wanted to be
@@ -759,7 +800,8 @@ doing anyway.
 Rhythm of the Wild {1}{R}{G}
 Enchantment
 Creature spells you control can't be countered.
-Nontoken creatures you control have riot. (They enter the battlefield with your choice of a +1/+1 counter or haste.)
+Nontoken creatures you control have riot. (They enter the battlefield with your choice of a +1/+1
+counter or haste.)
 ```
 
 This seems really helpful  More +1/+1 counters to proliferate, defends against counterspells, cheap to put down.
@@ -769,7 +811,8 @@ This seems really helpful  More +1/+1 counters to proliferate, defends against c
 ```
 Master Biomancer {2}{G}{U}
 Creature — Elf Wizard
-Each other creature you control enters the battlefield with a number of additional +1/+1 counters on it equal to Master Biomancer's power and as a Mutant in addition to its other types.
+Each other creature you control enters the battlefield with a number of additional +1/+1 counters on it
+equal to Master Biomancer's power and as a Mutant in addition to its other types.
 2/4
 ```
 
@@ -779,7 +822,8 @@ Each other creature you control enters the battlefield with a number of addition
 Forgotten Ancient {3}{G}
 Creature — Elemental
 Whenever a player casts a spell, you may put a +1/+1 counter on Forgotten Ancient.
-At the beginning of your upkeep, you may move any number of +1/+1 counters from Forgotten Ancient onto other creatures.
+At the beginning of your upkeep, you may move any number of +1/+1 counters from Forgotten Ancient onto
+other creatures.
 0/3
 ```
 
@@ -788,7 +832,8 @@ At the beginning of your upkeep, you may move any number of +1/+1 counters from 
 ```
 Evolution Sage {2}{G}
 Creature — Elf Druid
-Whenever a land enters the battlefield under your control, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+Whenever a land enters the battlefield under your control, proliferate. (Choose any number of permanents
+and/or players, then give each another counter of each kind already there.)
 3/2
 ```
 
@@ -796,7 +841,8 @@ Whenever a land enters the battlefield under your control, proliferate. (Choose 
 ```
 Inexorable Tide {3}{U}{U}
 Enchantment
-Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each
+another counter of each kind already there.)
 ```
 
 
@@ -804,7 +850,8 @@ Whenever you cast a spell, proliferate. (Choose any number of permanents and/or 
 ```
 Bloom Hulk {3}{G}
 Creature — Plant Elemental
-When Bloom Hulk enters the battlefield, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+When Bloom Hulk enters the battlefield, proliferate. (Choose any number of permanents and/or players,
+then give each another counter of each kind already there.)
 4/4
 ```
 
@@ -813,7 +860,8 @@ When Bloom Hulk enters the battlefield, proliferate. (Choose any number of perma
 ```
 Bred for the Hunt {1}{G}{U}
 Enchantment
-Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.
+Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw
+a card.
 ```
 
 
@@ -830,8 +878,10 @@ Whenever you draw a card, put a +1/+1 counter on Lorescale Coatl.
 Simic Ascendancy {G}{U}
 Enchantment
 {1}{G}{U}: Put a +1/+1 counter on target creature you control.
-Whenever one or more +1/+1 counters are put on a creature you control, put that many growth counters on Simic Ascendancy.
-At the beginning of your upkeep, if Simic Ascendancy has twenty or more growth counters on it, you win the game.
+Whenever one or more +1/+1 counters are put on a creature you control, put that many growth counters on
+Simic Ascendancy.
+At the beginning of your upkeep, if Simic Ascendancy has twenty or more growth counters on it, you win
+the game.
 ```
 
 
@@ -851,7 +901,8 @@ attention to this.
 ```
 Inspiring Call {2}{G}
 Instant
-Draw a card for each creature you control with a +1/+1 counter on it. Those creatures gain indestructible until end of turn.
+Draw a card for each creature you control with a +1/+1 counter on it. Those creatures gain
+indestructible until end of turn.
 ```
 
 Protection and draw, if you're already putting counters on things
@@ -870,7 +921,8 @@ Choose any number of target creatures. Double the number of +1/+1 counters on ea
 ```
 Invigorating Surge {2}{G}
 Instant
-Put a +1/+1 counter on target creature you control, then double the number of +1/+1 counters on that creature.
+Put a +1/+1 counter on target creature you control, then double the number of +1/+1 counters on that
+creature.
 ```
 
 
@@ -878,7 +930,8 @@ Put a +1/+1 counter on target creature you control, then double the number of +1
 ```
 Biogenic Upgrade {4}{G}{G}
 Sorcery
-Distribute three +1/+1 counters among one, two, or three target creatures, then double the number of +1/+1 counters on each of those creatures.
+Distribute three +1/+1 counters among one, two, or three target creatures, then double the number of
++1/+1 counters on each of those creatures.
 ```
 
 
@@ -886,8 +939,10 @@ Distribute three +1/+1 counters among one, two, or three target creatures, then 
 ```
 The Ozolith {1}
 Legendary Artifact
-Whenever a creature you control leaves the battlefield, if it had counters on it, put those counters on The Ozolith.
-At the beginning of combat on your turn, if The Ozolith has counters on it, you may move all counters from The Ozolith onto target creature.
+Whenever a creature you control leaves the battlefield, if it had counters on it, put those counters on
+The Ozolith.
+At the beginning of combat on your turn, if The Ozolith has counters on it, you may move all counters
+from The Ozolith onto target creature.
 ```
 
 This is just terrifying in Ainmar.  Remove Ainmar, next turn he's right back and just as big.  I have one you can borrow, or possibly trade
@@ -898,7 +953,8 @@ me for.
 ```
 Hardened Scales {G}
 Enchantment
-If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.
+If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters
+are put on it instead.
 ```
 
 
@@ -906,7 +962,8 @@ If one or more +1/+1 counters would be put on a creature you control, that many 
 ```
 Branching Evolution {2}{G}
 Enchantment
-If one or more +1/+1 counters would be put on a creature you control, twice that many +1/+1 counters are put on that creature instead.
+If one or more +1/+1 counters would be put on a creature you control, twice that many +1/+1 counters are
+put on that creature instead.
 ```
 
 Hardened scales is probably better overall, since it only costs 1 to play, but if you have this + Ozolith in play, I think you just win.
@@ -973,7 +1030,8 @@ Mystic Sanctuary
 Land — Island
 ({T}: Add {U}.)
 Mystic Sanctuary enters the battlefield tapped unless you control three or more other Islands.
-When Mystic Sanctuary enters the battlefield untapped, you may put target instant or sorcery card from your graveyard on top of your library.
+When Mystic Sanctuary enters the battlefield untapped, you may put target instant or sorcery card from
+your graveyard on top of your library.
 ```
 
 You said you wanted some ways to get instants & sorceries back.  Here's one that takes a land slot.
@@ -984,7 +1042,8 @@ You said you wanted some ways to get instants & sorceries back.  Here's one that
 Karn's Bastion
 Land
 {T}: Add {C}.
-{4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
+{4}, {T}: Proliferate. (Choose any number of permanents and/or players, then give each another counter
+of each kind already there.)
 ```
 
 ### Bonders' Enclave $2.50
