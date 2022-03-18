@@ -1,32 +1,58 @@
-N: Not ~~~ M: Medium ~~~ Y: Yummy
+N: Not ~~~ M: Medium ~~~ Y: Yummy 
+
 Chinese:
+
 Yum's Asian Bistro: N: Way too much sugar in Thai dish. Not a big fan on the Chinese dishes either.
+
 Asian Taste in Hampden: N: eggplant was odd/weird. Thai food had way too much sugar.
+
 Sunny's Carry Out: M: crispy beef is good. mala chicken was great. Tso tofu was too sweet. Honestly, the whole experience had a lot of too much sugar. Mai fun not impressive. Hot & Sour Soup boring, bland, and uninspired.
+
 Chinese Express on 33rd: M／Y: closed during pandemic, opened, but possibly not as good? used to have great vegetarian menus and fake meat. wonderful, spicy Hot & Sour soup. Lo Mein only decent. 
+
 ~
-Thai
+Thai:
+
 Thai Arroy: Y： Very good! Has mock duck. 
+
 Mayuree Thai Tavern: Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. 
+
 MoMo Thai & catering: Y: yummy vendor! found at farmers markets. maybe do catering sometime?
+
 Kung Nine Thai: M: not the best experience. 
 
 ~
+
 Kohinoor: Y: quite delicious. good naan and pasanda.
+
 Helmand: Y: Very good! also awesome people.
+
 Nepal House: Y: Great! 
+
 Kabul Fresh Grill: Y: Delicious! 
+
 ~
+
 Pizza:
+
 Noonas: Y: the winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
+
 ~
+
 Japanese:
+
 Aloha Sushi: M: good. perhaps better not as delivery?
+
 Minato Sushi bar: M: good! want to try in person as well. 
+
 ~
-Papi's Tacos: Y: not amazingly cheap, but really delicious. Has 
+
+Papi's Tacos: Y: not amazingly cheap, but really delicious. Has used to be hard to find birria tacos!
+
 Ekiben: Y: delicious, somewhat greasy. eat quickly.
+
 Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. Used to have burger specials on Monday.
+
 Future thoughts:
 Thai Street: heard good things, wish to go. 
 Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
