@@ -147,7 +147,7 @@ Aether Snap {3}{B}{B}
 Sorcery
 Remove all counters from all permanents and exile all tokens.
 ```
-### - Eye of Singularity - Token Removal
+### Eye of Singularity - Token Removal
 ```
 Eye of Singularity {3}{W}
 World Enchantment
@@ -175,6 +175,13 @@ Echoing Decay {1}{B}
 Instant
 Target creature and all other creatures with the same name as that creature get -2/-2 until end of turn.
 ```
+### Maelstrom Pulse
+```
+Maelstrom Pulse {1}{B}{G}
+Sorcery
+Destroy target nonland permanent and all other permanents with the same name as that permanent.
+```
+
 ### Elkin Lair - Wrecks control decks
 ```
 Elkin Lair {3}{R}
