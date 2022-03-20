@@ -341,6 +341,12 @@ Permanents you control gain hexproof and indestructible until end of turn.
 
 Fantastic full board defense.  Note that's all permanents, so everything on your board.
 
+### Burgeoning $30
+```
+Burgeoning {G}
+Enchantment
+Whenever an opponent plays a land, you may put a land card from your hand onto the battlefield.
+```
 
 ### Farseek $2
 ```
@@ -651,6 +657,17 @@ Ferocious — {2}{G/U}{G/U}: Draw a card for each creature you control with powe
 Puts counters on your stuff, and has repeatable card draw.  With a few big creatures, you could easialy be paying less than one mana per
 draw, which is really good.  I wish this guy was legendary, he seems like he'd be a blast to build as a commander.
 
+
+### Valakut Exploration
+```
+Valakut Exploration {2}{R}
+Enchantment
+Landfall — Whenever a land enters the battlefield under your control, exile the
+top card of your library. You may play that card for as long as it remains
+exiled. At the beginning of your end step, if there are cards exiled with
+Valakut Exploration, put them into their owner's graveyard, then Valakut
+Exploration deals that much damage to each opponent.
+```
 
 ### Garruk's Uprising $2
 ```
