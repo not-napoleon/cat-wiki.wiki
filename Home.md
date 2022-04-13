@@ -24,7 +24,7 @@ You can use this feature to add new pages, by creating a link to a page that doe
 
 ## Social Stuff
 * [[Movie Night]]
-
+* [[Local Attractions]]
 
 ## Gaming Pages
 
