@@ -2,7 +2,6 @@
 
 ## List of Movie Suggestions
 
-* Blade Runner 2049
 * Burn After Reading
 * Cinderella (Billy Porter, Brosnan)
 * Protégé
@@ -22,3 +21,4 @@
 
 ## Previous Movie Nights
 * Old Guard (2022-04-07)
+* Blade Runner 2049 (2022-04-13)
