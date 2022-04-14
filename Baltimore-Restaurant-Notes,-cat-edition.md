@@ -54,5 +54,6 @@ Ekiben: Y: delicious, somewhat greasy. eat quickly.
 Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. Used to have burger specials on Monday.
 
 <b>Future thoughts:</b>
-Thai Street: heard good things, wish to go. 
+Thai Street, Cafe Los Suenos, Jong Kak, Kong pocha, Guildford hall brewery, le comptoir du vin, Pariah  brewery, Union brewery, Waverly brewery, Nepenthe, Be One Korean bbq, Peabody Heights, Good Neighbor, : heard good things, wish to go. 
 Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
+Ellicott City: Korean Way area, Bon Chon, Honey Pig, Lotte Plaza food courts, Iron Age, 
