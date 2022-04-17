@@ -59,6 +59,8 @@ Golden West: nice place, green burger is K's fav. sweet potato fries are good, b
  
 Annabel Lee tavern: cute ambiance, K did not like the food.
 
+Dutch Courage: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
+
 <b>Future thoughts:</b>
 Thai Street, Cafe Los Suenos, Jong Kak, Kong pocha, Guildford hall brewery, le comptoir du vin, Pariah  brewery, Union brewery, Waverly brewery, Nepenthe, Be One Korean bbq, Peabody Heights, Good Neighbor, : heard good things, wish to go. 
 Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
