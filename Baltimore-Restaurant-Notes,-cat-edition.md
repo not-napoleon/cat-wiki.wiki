@@ -21,6 +21,8 @@ MoMo Thai & catering: Y: yummy vendor! found at farmers markets. maybe do cateri
 
 Kung Nine Thai: M: not the best experience. 
 
+Rod Dee Thai: M: decent, tasty, bit too small portions. sauces small amount too sweet--we asked for 2 and 3 out of 0-5 spicy. it wasnt death hot, and we could have gone a tiny bit hotter for more flavor. the crispy chicken wasnt able to maintain crisp in thin basil sauce. 
+
 ~
 
 Kohinoor: Y: quite delicious. good naan and pasanda.
@@ -52,6 +54,12 @@ Papi's Tacos: Y: not amazingly cheap, but really delicious. Has used to be hard 
 Ekiben: Y: delicious, somewhat greasy. eat quickly.
 
 Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. Used to have burger specials on Monday.
+
+Golden West: M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt [bring own rosemary?]. garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
+ 
+Annabel Lee tavern: N: cute ambiance, K did not like the food.
+
+Dutch Courage: Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
 
 <b>Future thoughts:</b>
 Thai Street, Cafe Los Suenos, Jong Kak, Kong pocha, Guildford hall brewery, le comptoir du vin, Pariah  brewery, Union brewery, Waverly brewery, Nepenthe, Be One Korean bbq, Peabody Heights, Good Neighbor, : heard good things, wish to go. 
