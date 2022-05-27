@@ -23,6 +23,7 @@ Kung Nine Thai: M: not the best experience.
 
 Rod Dee Thai: M: decent, tasty, bit too small portions. sauces small amount too sweet--we asked for 2 and 3 out of 0-5 spicy. it wasnt death hot, and we could have gone a tiny bit hotter for more flavor. the crispy chicken wasnt able to maintain crisp in thin basil sauce. 
 
+Thai Elephant on Eutaw: N: sir fries were burnt, not enough flavor,  nothing was spicy. 
 ~
 
 Kohinoor: Y: quite delicious. good naan and pasanda.
@@ -53,7 +54,7 @@ Papi's Tacos: Y: not amazingly cheap, but really delicious. Has used to be hard 
 
 Ekiben: Y: delicious, somewhat greasy. eat quickly.
 
-Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. Used to have burger specials on Monday.
+Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT unimpressed with burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
 
 Golden West: M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt [bring own rosemary?]. garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
  
