@@ -1,75 +1,122 @@
+# Baltimore Restaurant Notes
 N: Not ~~~ M: Medium ~~~ Y: Yummy 
 
-<i>Chinese:</i>
+## Chinese:
+### Orient Express on Saint Paul
+[Website](https://orientexpressbaltimoremd.com/20338)
+- Large menu of authentic Szechuan food.
+- Very spicy.
+- Some American-style Chinese food also
+- We had a hard time placing an order via the app.
 
-Yum's Asian Bistro: N: Way too much sugar in Thai dish. Not a big fan on the Chinese dishes either.
+### Yum's Asian Bistro:
+N: Way too much sugar in Thai dish. Not a big fan on the Chinese dishes either.
 
-Asian Taste in Hampden: N: eggplant was odd/weird. Thai food had way too much sugar.
+### Asian Taste in Hampden: 
+N: eggplant was odd/weird. Thai food had way too much sugar.
 
-Sunny's Carry Out: M: crispy beef is good. mala chicken was great. Tso tofu was too sweet. Honestly, the whole experience had a lot of too much sugar. Mai fun not impressive. Hot & Sour Soup boring, bland, and uninspired.
+### Sunny's Carry Out: 
+M: crispy beef is good. mala chicken was great. Tso tofu was too sweet. Honestly, the whole experience had a lot of too much sugar. Mai fun not impressive. Hot & Sour Soup boring, bland, and uninspired.
 
-Chinese Express on 33rd: M／Y: closed during pandemic, opened, but possibly not as good? used to have great vegetarian menus and fake meat. wonderful, spicy Hot & Sour soup. Lo Mein only decent. 
+### Chinese Express on 33rd: 
+M／Y: closed during pandemic, opened, but possibly not as good? used to have great vegetarian menus and fake meat. wonderful, spicy Hot & Sour soup. Lo Mein only decent. 
 
-~
-<i>Thai:</i>
+## Thai:
 
-Thai Arroy: Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in [has a lot of egg]. mr green is earthy and yum.
+### Thai Arroy: 
+Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
 
-Mayuree Thai Tavern: Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. 
+### Mayuree Thai Tavern: 
+Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. 
 
-MoMo Thai & catering: Y: yummy vendor! found at farmers markets. maybe do catering sometime?
+### MoMo Thai & catering: 
+Y: yummy vendor! found at farmers markets. maybe do catering sometime?
 
-Kung Nine Thai: M: not the best experience. 
+### Kung Nine Thai: 
+M: not the best experience. 
 
-Rod Dee Thai: M: decent, tasty, bit too small portions. sauces small amount too sweet--we asked for 2 and 3 out of 0-5 spicy. it wasnt death hot, and we could have gone a tiny bit hotter for more flavor. the crispy chicken wasnt able to maintain crisp in thin basil sauce. 
+### Rod Dee Thai:
+M: decent, tasty, bit too small portions. sauces small amount too sweet--we asked for 2 and 3 out of 0-5 spicy. it wasnt death hot, and we could have gone a tiny bit hotter for more flavor. the crispy chicken wasnt able to maintain crisp in thin basil sauce. 
 
-Thai Elephant on Eutaw: N: sir fries were burnt, not enough flavor,  nothing was spicy. 
-~
+### Thai Elephant on Eutaw:
+N: sir fries were burnt, not enough flavor,  nothing was spicy. 
 
-Kohinoor: Y: quite delicious. good naan and pasanda.
+## Indian & Middle Eastern
 
-Helmand: Y: Very good! also awesome people.
+### Kohinoor:
+Y: quite delicious. good naan and pasanda.
 
-Nepal House: Y: Great! 
+### Helmand:
+Y: Very good! also awesome people.
 
-Kabul Fresh Grill: Y: Delicious! 
-Zaatar: Y!: everything is delicious 
+### Nepal House: 
+Y: Great! 
 
-~
+### Kabul Fresh Grill:
+Y: Delicious! 
 
-<i>Pizza:</i>
+### Zaatar:
+Y!: everything is delicious 
 
-Noonas: Y: the winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
+## Pizza
+### Noonas:
+Y: the winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
 
-~
+## Japanese:
 
-<i>Japanese:</i>
+### Aloha Sushi:
+M: good. perhaps better not as delivery?
 
-Aloha Sushi: M: good. perhaps better not as delivery?
+### Minato Sushi bar:
+M: good! want to try in person as well. 
 
-Minato Sushi bar: M: good! want to try in person as well. 
+### Umi Sushi in Ellicott City:
+Y: always  delicious. 
+- Make reservations; they have a nice outdoor space
 
-~
+## Baltimore Institutions
+### Papi's Tacos: 
+Y: not amazingly cheap, but really delicious. Has used to be hard to find birria tacos!
 
-Papi's Tacos: Y: not amazingly cheap, but really delicious. Has used to be hard to find birria tacos!
+### Ekiben:
+Y: delicious, somewhat greasy. eat quickly.
 
-Ekiben: Y: delicious, somewhat greasy. eat quickly.
+### Rocket to Venus in Hampden:
+M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT unimpressed with burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
 
-Rocket to Venus in Hampden: M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT unimpressed with burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
-
-Golden West: M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt [bring own rosemary?]. garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
+### Golden West:
+M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
  
-Annabel Lee tavern: N: cute ambiance, K did not like the food.
+### Annabel Lee tavern:
+N: cute ambiance, K did not like the food.
 
-Dutch Courage: Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
+### Dutch Courage:
+Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
 
-Umi Sushi in Ellicott City: Y: always  delicious. 
-
-New Generation Hot Pot: Y: so so good! And easy for everyone to enjoy. 
-
+### New Generation Hot Pot:
+Y: so so good! And easy for everyone to enjoy. 
 
 
-<b>Future thoughts:</b>
-Thai Street, Cafe Los Suenos, Jong Kak, Kong pocha, Guildford hall brewery, le comptoir du vin, Pariah  brewery, Union brewery, Waverly brewery, Nepenthe, Be One Korean bbq, Peabody Heights, Good Neighbor, : heard good things, wish to go. 
-Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
-Ellicott City: Korean Way area, Bon Chon, Honey Pig, Lotte Plaza food courts, Iron Age, 
+
+## Future thoughts
+- Thai Street
+-  Cafe Los Suenos
+-  Jong Kak
+-  Kong pocha
+-  Guildford hall brewery
+-  le comptoir du vin
+-  Pariah  brewery
+-  Union brewery
+-  Waverly brewery
+-  Nepenthe
+-  Be One Korean bbq
+-  Peabody Heights
+-  Good Neighbor: heard good things, wish to go. 
+- Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
+
+Ellicott City:
+- Korean Way area
+-  Bon Chon
+-  Honey Pig
+-  Lotte Plaza food courts
+-  Iron Age 
