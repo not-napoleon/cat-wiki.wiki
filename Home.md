@@ -17,7 +17,7 @@ Links are the core of a wiki, and there are two ways to add them.  External link
 Internal links use a double square bracket, with an optional title:
 ```
 [[Internal Page]]
-[[Link Tile|another page]]
+[[another page|Link Title]]
 ```
 
 You can use this feature to add new pages, by creating a link to a page that doesn't exist yet.  After you save your changes, that will show up as a red link, and following it will put you into the editor for that page.  From there you can add whatever you want to.  There's also a new page button near the top right.
