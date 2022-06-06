@@ -6,4 +6,4 @@ Page for listing places and projects around reusing things
 * [Upcycled local plastics recycling](https://www.goupcycled.com/)
 * [The Loading Dock building materials reuse](https://www.loadingdock.org/m/)
 * [Second Chance furniture & building materials reuse](https://www.secondchanceinc.org/)
-* [Community Forklift furniture & building materials reuse, Hyattsville-ish](https://communityforklift.org/) 
+* [Community Forklift furniture & building materials reuse](https://communityforklift.org/), Hyattsville-ish
