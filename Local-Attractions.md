@@ -7,6 +7,9 @@ https://www.guinnessbrewerybaltimore.com/
 ### Rawlings Conservatory at Druid Hill Park
 https://bcrp.baltimorecity.gov/rawlingsconservatory
 
+### AVAM (American Visionary Art Museum)
+https://www.avam.org/
+
 ## DC Area
 
 ### Seneca Quarry (C&O Canal Park, around lock 24)
