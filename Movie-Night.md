@@ -16,14 +16,24 @@
   - Once Upon a Time in Mexico
 - Gunpowder Milkshake
 - Swiss Army Man
-- Dune
 - Casablanca
 - Venom
 - Ratatouille  
 - Shaolin Soccer
 - God of Cookery
 - Intersteller
+- Dead Ringers (for Halloween?)
+- Hidden Fortress
+- Dredd
+- Yojimbo
+	- then, on another night, Sanjuro
+- Ghost Dog
+- Citizen Kane
+- The Exorcist III (apparently good on it's own)
+- Fallen Idol
+- 
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
+- Dune (2022-06-23)
