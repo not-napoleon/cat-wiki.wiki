@@ -24,6 +24,7 @@
 - Intersteller
 - Hidden Fortress
 - Fifth Element 
+- Dredd
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
