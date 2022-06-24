@@ -25,6 +25,7 @@
 - Hidden Fortress
 - Fifth Element 
 - Dredd
+- Dead Ringers (for Halloween edition)
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
