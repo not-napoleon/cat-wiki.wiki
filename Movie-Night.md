@@ -23,6 +23,8 @@
 - Shaolin Soccer
 - God of Cookery
 - Intersteller
+- Hidden Fortress
+- Fifth Element 
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
