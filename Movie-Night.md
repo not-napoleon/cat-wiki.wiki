@@ -22,9 +22,10 @@
 - Shaolin Soccer
 - God of Cookery
 - Intersteller
-- Dead Ringers (for Halloween?)
 - Hidden Fortress
+- Fifth Element 
 - Dredd
+- Dead Ringers (for Halloween edition)
 - Yojimbo
 	- then, on another night, Sanjuro
 - Ghost Dog
