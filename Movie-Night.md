@@ -16,7 +16,6 @@
   - Once Upon a Time in Mexico
 - Gunpowder Milkshake
 - Swiss Army Man
-- Dune
 - Casablanca
 - Venom
 - Ratatouille  
@@ -29,3 +28,4 @@
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
+- Dune (2022-06-23)
