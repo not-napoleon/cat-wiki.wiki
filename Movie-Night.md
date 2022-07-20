@@ -32,6 +32,7 @@
 - Citizen Kane
 - The Exorcist III (apparently good on it's own)
 - Fallen Idol
+- The Men Who Stare at Goats
 - 
 
 ## Previous Movie Nights
