@@ -24,8 +24,8 @@ coat.  Add broth, enough to cover the veg.  Simmer until potatoes are well
 cooked, about an hour.  Blend about half until creamy.
 
 ## Camp Slaw
-* Red and/or green cabbage
-* Up to half as much volume of turnips, carrots, kohlrabi
+* 1-3 cups red and/or green cabbage
+* Up to half as much volume as cabbage in turnips, carrots, kohlrabi
 * Apple cider or white vinegar
 * lemon juice
 * Olive or canola oil
