@@ -9,7 +9,6 @@
 - Orlando 
 - Needle in a Timestack
 - Kung Fu Hustle
-- Shape of Water
 - Only Lovers Left Alive
 - El Mariachi
   - Desperado
@@ -33,9 +32,10 @@
 - The Exorcist III (apparently good on it's own)
 - Fallen Idol
 - The Men Who Stare at Goats
-- 
+
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
 - Dune (2022-06-23)
+- Shape of Water (2022-07-21)
