@@ -32,8 +32,13 @@
 - The Exorcist III (apparently good on it's own)
 - Fallen Idol
 - The Men Who Stare at Goats
-
-
+- everything everywhere all at once
+- the favourite (2018)
+- knives out
+- spiderman: into the spiderverse
+- before sunrise / before sunset / before midnight 
+- The farewell (2019)
+- annihilation (2018)
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
