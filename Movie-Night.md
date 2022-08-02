@@ -39,6 +39,8 @@
 - before sunrise / before sunset / before midnight 
 - The farewell (2019)
 - annihilation (2018)
+- The Road to El Dorado (2000)
+
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
