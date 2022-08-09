@@ -113,6 +113,9 @@ Y: so so good! And easy for everyone to enjoy.
 -  Peabody Heights
 -  Good Neighbor: heard good things, wish to go. 
 - Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
+- Horus Cafe
+- king of koshary
+- koshary corner [columbia]
 
 Ellicott City:
 - Korean Way area
