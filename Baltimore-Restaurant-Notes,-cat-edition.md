@@ -49,6 +49,9 @@ Y: quite delicious. good naan and pasanda.
 ### Helmand:
 Y: Very good! also awesome people.
 
+### Kebap Kuizine:
+Y: Delicious--the bread was obsessive levels of good! Rice and main dishes all very delicious as well, though M was not as impressed with the hummus, eggplant dip, and spinach dip as he wanted to be. 
+
 ### Nepal House: 
 Y: Great! 
 
