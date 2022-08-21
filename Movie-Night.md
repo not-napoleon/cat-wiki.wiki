@@ -2,88 +2,89 @@
 
 ## List of Movie Suggestions
 
+- Another Earth
+- Big Fish (2003)
+- Birdman
+- Black Coal, Thin Ice
 - Burn After Reading
+- Carol
+- Casablanca
+- Catch Me if You Can
+- Centerstage 
 - Cinderella (Billy Porter, Brosnan)
-- Protégé
-- Thomas Crowne Affair (Brosnan, Rene Russo)
-- Orlando 
-- Needle in a Timestack
-- Kung Fu Hustle
-- Only Lovers Left Alive
-- El Mariachi
+- Citizen Kane
+- Coco
+- Dead Ringers (for Halloween edition)
+- Dirty Dancing 
+- Dredd
+- El Mariachi 
   - Desperado
   - Once Upon a Time in Mexico
-- Gunpowder Milkshake
-- Swiss Army Man
-- Casablanca
-- Venom
-- Prey in Comanche language
-- Big Fish (2003)
-- Ratatouille  
-- Shaolin Soccer
-- God of Cookery
-- Another Earth
-- Intersteller
-- Hidden Fortress
-- The Island (2005)
-- Fifth Element 
-- life of pi
-- Lady Bird
-- black swan 
-- The Fall
-- booksmart
-- Dredd
-- Dead Ringers (for Halloween edition)
-- Yojimbo
-	- then, on another night, Sanjuro
-- Ghost Dog
-- In Time (2011)
-- Gravity
-- Citizen Kane
-- The Exorcist III (apparently good on it's own)
+- Faces Places
 - Fallen Idol
-- The Men Who Stare at Goats
-- everything everywhere all at once
-- the favourite (2018)
-- knives out
-- Personal Shopper
-- spiderman: into the spiderverse
-- before sunrise / before sunset / before midnight 
-- The farewell (2019)
-- annihilation (2018)
-- Black Coal, Thin Ice
-- The Road to El Dorado (2000)
-- Coco
-- Seven Psychopaths 
-- John wick (trilogy?)
-- Carol
-- No (2012)
-- Zama
-- Dirty Dancing 
-- The Lobster (2015)
+- Fifth Element 
+- Ghost Dog
+- God of Cookery
 - Grand Budapest Hotel
+- Gravity
+- Gunpowder Milkshake
+- Her
+- Hidden Fortress
+- Holy Motors
+- In Time (2011)
+- Inside Llewelyn Davis
+- Inside Out
+- Intersteller
+- John wick (trilogy?)
+- Kung Fu Hustle
+- Lady Bird
+- Midnight in Paris
+- Moonrise Kingdom
+- Needle in a Timestack
+- Nightcrawler
+- No (2012)
+- Only Lovers Left Alive
+- Orlando 
+- Prey in Comanche language
+- Protégé
+- Ratatouille  
+- Secret of Kells
+- Seven Psychopaths 
+- Shaolin Soccer
+- Swiss Army Man
+- The Artist (2011)
+- The Exorcist III (apparently good on it's own)
+- The Fall
+- The Imitation Game
+- The Island (2005)
+- The Lobster (2015)
+- The Men Who Stare at Goats
+- The Road to El Dorado (2000)
+- The Theory of Everything
+- The World’s End
+- The farewell (2019)
+- Thomas Crowne Affair (Brosnan, Rene Russo)
+- Tinker Tailer Soldier Spy
 - Uncle Boonme who can recall his past lives 
 - Under the Skin
-- Faces Places
-- Inside Llewelyn Davis
-- Holy Motors
-- Inside Out
-- The World’s End
-- Tinker Tailer Soldier Spy
-- Your Name (2016) (anime)
-- The Imitation Game
+- Venom
 - Whiplash
-- Centerstage 
-- Moonrise Kingdom
-- Nightcrawler
-- Her
-- The Theory of Everything
-- Midnight in Paris
-- Birdman
-- The Artist (2011)
+- Yojimbo 
+  - then, on another night, Sanjuro
+- Your Name (2016) (anime)
+- Zama
+- annihilation (2018)
+- before sunrise / before sunset / before midnight 
+- black swan 
+- booksmart
+- everything everywhere all at once
+- life of pi
+- spiderman: into the spiderverse
+- the favourite (2018)
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
 - Blade Runner 2049 (2022-04-13)
 - Dune (2022-06-23)
 - Shape of Water (2022-07-21)
+- Knives Out (2022-08-11)
