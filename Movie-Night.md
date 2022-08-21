@@ -44,6 +44,7 @@
 - The Road to El Dorado (2000)
 - Coco
 - John wick (trilogy?)
+- Carol
 
 
 ## Previous Movie Nights
