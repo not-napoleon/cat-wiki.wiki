@@ -42,6 +42,9 @@
 - The farewell (2019)
 - annihilation (2018)
 - The Road to El Dorado (2000)
+- Coco
+- John wick (trilogy?)
+
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
