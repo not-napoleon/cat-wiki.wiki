@@ -18,12 +18,18 @@
 - Casablanca
 - Venom
 - Prey in Comanche language
+- Big Fish (2003)
 - Ratatouille  
 - Shaolin Soccer
 - God of Cookery
+- Another Earth
 - Intersteller
 - Hidden Fortress
+- The Island (2005)
 - Fifth Element 
+- life of pi
+- Lady Bird
+- black swan 
 - The Fall
 - booksmart
 - Dredd
@@ -31,6 +37,8 @@
 - Yojimbo
 	- then, on another night, Sanjuro
 - Ghost Dog
+- In Time (2011)
+- Gravity
 - Citizen Kane
 - The Exorcist III (apparently good on it's own)
 - Fallen Idol
@@ -38,18 +46,39 @@
 - everything everywhere all at once
 - the favourite (2018)
 - knives out
+- Personal Shopper
 - spiderman: into the spiderverse
 - before sunrise / before sunset / before midnight 
 - The farewell (2019)
 - annihilation (2018)
+- Black Coal, Thin Ice
 - The Road to El Dorado (2000)
 - Coco
 - Seven Psychopaths 
 - John wick (trilogy?)
 - Carol
 - No (2012)
-
-
+- Zama
+- The Lobster (2015)
+- Grand Budapest Hotel
+- Uncle Boonme who can recall his past lives 
+- Under the Skin
+- Faces Places
+- Inside Llewelyn Davis
+- Holy Motors
+- Inside Out
+- The World’s End
+- Tinker Tailer Soldier Spy
+- Your Name (2016) (anime)
+- The Imitation Game
+- Whiplash
+- Moonrise Kingdom
+- Nightcrawler
+- Her
+- The Theory of Everything
+- Midnight in Paris
+- Birdman
+- The Artist (2011)
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
