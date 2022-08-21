@@ -25,6 +25,7 @@
 - Hidden Fortress
 - Fifth Element 
 - The Fall
+- booksmart
 - Dredd
 - Dead Ringers (for Halloween edition)
 - Yojimbo
