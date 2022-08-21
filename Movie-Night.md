@@ -44,6 +44,7 @@
 - annihilation (2018)
 - The Road to El Dorado (2000)
 - Coco
+- Seven Psychopaths 
 - John wick (trilogy?)
 - Carol
 - No (2012)
