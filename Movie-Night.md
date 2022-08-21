@@ -59,6 +59,7 @@
 - Carol
 - No (2012)
 - Zama
+- Dirty Dancing 
 - The Lobster (2015)
 - Grand Budapest Hotel
 - Uncle Boonme who can recall his past lives 
@@ -72,6 +73,7 @@
 - Your Name (2016) (anime)
 - The Imitation Game
 - Whiplash
+- Centerstage 
 - Moonrise Kingdom
 - Nightcrawler
 - Her
