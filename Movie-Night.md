@@ -32,6 +32,7 @@
 - Hidden Fortress
 - Holy Motors
 - In Time (2011)
+- Paprika
 - Inside Llewelyn Davis
 - Inside Out
 - Intersteller
