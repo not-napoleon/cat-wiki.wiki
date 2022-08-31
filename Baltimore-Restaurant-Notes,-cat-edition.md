@@ -1,12 +1,11 @@
 # Baltimore Restaurant Notes
-N: Not ~~~ M: Medium ~~~ Y: Yummy 
+N: Not ~~~ M: Middling ~~~ Y: Yummy 
 
 ## Chinese:
 ### Orient Express on Saint Paul
 [Website](https://orientexpressbaltimoremd.com/20338)
-- Large menu of authentic Szechuan food.
+- Large menu of authentic Szechuan food. Some American-style Chinese food also
 - Very spicy.
-- Some American-style Chinese food also
 - We had a hard time placing an order via the app.
 
 ### Yum's Asian Bistro:
@@ -41,7 +40,7 @@ M: decent, tasty, bit too small portions. sauces small amount too sweet--we aske
 ### Thai Elephant on Eutaw:
 N: sir fries were burnt, not enough flavor,  nothing was spicy. 
 
-## Indian & Middle Eastern
+## Indian & Middle Eastern & Mediterranean:
 
 ### Kohinoor:
 Y: quite delicious. good naan and pasanda.
@@ -73,10 +72,6 @@ M: good. perhaps better not as delivery?
 ### Minato Sushi bar:
 M: good! want to try in person as well. 
 
-### Umi Sushi in Ellicott City:
-Y: always  delicious. 
-- Make reservations; they have a nice outdoor space
-
 ## Baltimore Institutions
 ### Papi's Tacos: 
 Y: not amazingly cheap, but really delicious. Has used to be hard to find birria tacos!
@@ -96,10 +91,25 @@ N: cute ambiance, K did not like the food.
 ### Dutch Courage:
 Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
 
+## Towson:
+
 ### New Generation Hot Pot:
 Y: so so good! And easy for everyone to enjoy. 
 
+## Ellicott City & Catonsville:
 
+### Umi Sushi:
+Y: always  delicious. 
+- Make reservations; they have a nice outdoor space
+
+### La Palapa:
+Y: always delicious.
+
+### Umami Mediterranean Kitchen:
+M: not K's favorite. 
+
+### Cake Wala: 
+Y: tried the black forest cake--it was nice!
 
 ## Future thoughts
 - Thai Street
