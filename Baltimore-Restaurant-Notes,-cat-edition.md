@@ -26,7 +26,7 @@ M／Y: closed during pandemic, opened, but possibly not as good? used to have gr
 Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
 
 ### Mayuree Thai Tavern: 
-Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. 
+Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. K liked Tom yum and Tom gha. Panang chicken 8/31/22 was not great, way too much peanut flavor, no complexity.  
 
 ### MoMo Thai & catering: 
 Y: yummy vendor! found at farmers markets. maybe do catering sometime?
