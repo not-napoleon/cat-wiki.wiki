@@ -86,7 +86,7 @@ M: fun atmosphere, don't ask too much of the menu, and you will have a good time
 M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
  
 ### Annabel Lee tavern:
-N: cute ambiance, K did not like the food.
+N: cute ambiance, K did not like the food. being sold. 
 
 ### Dutch Courage:
 Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
@@ -95,6 +95,9 @@ Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan 
 
 ### New Generation Hot Pot:
 Y: so so good! And easy for everyone to enjoy. 
+
+### El Gran Pollo:
+Y: all sauces good, green especially. yuca and plantains delicious. de-boned chicken is not as good as the whole chickens. 
 
 ## Ellicott City & Catonsville:
 
