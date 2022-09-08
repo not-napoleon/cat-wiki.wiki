@@ -31,7 +31,7 @@ Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, P
 ### MoMo Thai & catering: 
 Y: yummy vendor! found at farmers markets. maybe do catering sometime?
 
-### Kung Nine Thai: 
+### Khun Nine Thai: 
 M: not the best experience. 
 
 ### Rod Dee Thai:
@@ -39,6 +39,9 @@ M: decent, tasty, bit too small portions. sauces small amount too sweet--we aske
 
 ### Thai Elephant on Eutaw:
 N: sir fries were burnt, not enough flavor,  nothing was spicy. 
+
+### Thai Restaurant:
+Y: simple and good!
 
 ## Indian & Middle Eastern & Mediterranean:
 
@@ -61,6 +64,7 @@ Y: Delicious!
 Y!: everything is delicious 
 
 ## Pizza
+
 ### Noonas:
 Y: the winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
 
@@ -73,8 +77,9 @@ M: good. perhaps better not as delivery?
 M: good! want to try in person as well. 
 
 ## Baltimore Institutions
+
 ### Papi's Tacos: 
-Y: not amazingly cheap, but really delicious. Has used to be hard to find birria tacos!
+Y: not amazingly cheap, but really delicious. Has (used to be) hard to find birria tacos!
 
 ### Ekiben:
 Y: delicious, somewhat greasy. eat quickly.
@@ -83,7 +88,13 @@ Y: delicious, somewhat greasy. eat quickly.
 M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT unimpressed with burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
 
 ### Golden West:
-M: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
+Y: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
+
+### Spring Cafe:
+Y: small sizes, but delicious Afghan food! bread also yummy.
+
+### Clavel:
+Y: hard to get a table, so get there early or prepare to wait and have a drink at WC Harlans (no food), but really delicious.
  
 ### Annabel Lee tavern:
 N: cute ambiance, K did not like the food. being sold. 
@@ -115,27 +126,57 @@ M: not K's favorite.
 Y: tried the black forest cake--it was nice!
 
 ## Future thoughts
-- Thai Street
+-  Thai Street
+-  inca chicken
+-  sajoma
+-  shoyou
+-  penny black
 -  Cafe Los Suenos
 -  Jong Kak
 -  Kong pocha
+-  La cuchara
+-  Bodhi thai [fed hill -- bodhi corner in hampden not as well reviewed?]
+-  be more thai
+-  mali thai [glen burnie]
+-  my thai
+-  banthai
+-  winli chinese & thai restaurant
+-  thai landing [fancy]
 -  Guildford hall brewery
+-  Alma cocina latina
+-  food market [hampden]
+-  bluebird cocktail room
 -  le comptoir du vin
 -  Pariah  brewery
 -  Union brewery
 -  Waverly brewery
 -  Nepenthe
+-  samos [cash only]
 -  Be One Korean bbq
 -  Peabody Heights
 -  Good Neighbor: heard good things, wish to go. 
-- Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
-- Horus Cafe
-- king of koshary
-- koshary corner [columbia]
+-  Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
+-  Horus Cafe
+-  king of koshary
+-  hey daddies jamaican https://www.heydaddys.com/ 
+-  home maid brunch on key highway www.homemaidbrunch.com
+-  koshary corner [columbia]
+-  gunther & co [fancy]
+-  cosima [fancy]
+-  chachis chicken in faddensonen [from clavel]
+-  silver queen (high quality diner, make reservations)
+-  water for chocolate [signature experience suggested]
+-  blacksauce kitchen
+-  sally o (elevated comfort food)
+-  foraged [hyperseasonal, tiny plates]
+-  puerto 511
+-  harbor tandoor
+-  mama rosa's [filipino]
 
 Ellicott City:
-- Korean Way area
+-  Korean Way area
 -  Bon Chon
 -  Honey Pig
 -  Lotte Plaza food courts
 -  Iron Age 
+-  New hot pot and korean bbq in H Mart location.
