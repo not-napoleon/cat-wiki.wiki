@@ -46,7 +46,6 @@
 - No (2012)
 - Only Lovers Left Alive
 - Orlando 
-- Prey in Comanche language
 - Protégé
 - Ratatouille  
 - Secret of Kells
@@ -82,6 +81,8 @@
 - life of pi
 - spiderman: into the spiderverse
 - the favourite (2018)
+- Man on Wire (documentary)
+- Wendell & Wild
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
@@ -89,3 +90,4 @@
 - Dune (2022-06-23)
 - Shape of Water (2022-07-21)
 - Knives Out (2022-08-11)
+- Prey (in Comanche language) (2022-09-15)
