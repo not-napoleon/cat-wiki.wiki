@@ -76,6 +76,8 @@ M: good. perhaps better not as delivery?
 ### Minato Sushi bar:
 M: good! want to try in person as well. 
 
+### poblano Mexican halal grill.  Y: Fusion.  Good.  Spicy! Rice not impressive. 
+
 ## Baltimore Institutions
 
 ### Papi's Tacos: 
