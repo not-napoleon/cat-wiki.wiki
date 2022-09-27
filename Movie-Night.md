@@ -83,6 +83,9 @@
 - the favourite (2018)
 - Man on Wire (documentary)
 - Wendell & Wild
+- Blow Dry
+- Truly Madly Deeply
+
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
