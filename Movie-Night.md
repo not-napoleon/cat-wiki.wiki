@@ -16,6 +16,7 @@
 - Coco
 - Dead Ringers (for Halloween edition)
 - Dirty Dancing 
+- Charlie's Angels (2019)
 - Dredd
 - El Mariachi 
   - Desperado
