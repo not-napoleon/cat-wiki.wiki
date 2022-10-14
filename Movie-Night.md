@@ -87,7 +87,17 @@
 - Wendell & Wild
 - Blow Dry
 - Truly Madly Deeply
-
+- Imitation Game 
+- I'm thinking of ending things
+- synecdoche, new york
+- eyes wide shut
+- ma raineys black bottom
+- sorry to bother you
+- crimson peak
+- Philomena
+- Molly's Game
+- Citizen Kane and Mank duo.
+- Pan (2015)
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
