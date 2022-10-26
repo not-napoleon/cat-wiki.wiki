@@ -13,6 +13,9 @@ https://www.avam.org/
 ### Main Event Arcade (Columbia)
 https://www.mainevent.com/locations/maryland/columbia/
 
+### Bolton Hill Soup Club
+https://soupcoopdotcom.wordpress.com/calendar/
+
 ### Creepy Baltimore
 - [Banner Article](https://www.thebaltimorebanner.com/where-to-find-the-creepiest-places-in-baltimore-WRUJMITJ2RHSNE6XSLOXUJ3ATE/)
 	- Divine's Grave at Prospect Hill Cemetary
