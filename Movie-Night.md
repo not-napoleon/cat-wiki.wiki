@@ -65,6 +65,8 @@
 - The Theory of Everything
 - The World’s End
 - The farewell (2019)
+- The devil wears prada 
+- Volver
 - Thomas Crowne Affair (Brosnan, Rene Russo)
 - Tinker Tailer Soldier Spy
 - Uncle Boonme who can recall his past lives 
@@ -94,6 +96,8 @@
 - ma raineys black bottom
 - sorry to bother you
 - crimson peak
+- Once (2007)
+- Persepolis (2007)
 - Philomena
 - Molly's Game
 - Citizen Kane and Mank duo.
