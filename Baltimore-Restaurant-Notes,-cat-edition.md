@@ -20,6 +20,10 @@ M: crispy beef is good. mala chicken was great. Tso tofu was too sweet. Honestly
 ### Chinese Express on 33rd: 
 M／Y: closed during pandemic, opened, but possibly not as good? used to have great vegetarian menus and fake meat. wonderful, spicy Hot & Sour soup. Lo Mein only decent. 
 
+### Asian Court in Ellicott City
+[Website](https://www.asiancourtmd.com/)
+Offers dim sum experience on weekends!
+
 ## Thai:
 
 ### Thai Arroy: 
