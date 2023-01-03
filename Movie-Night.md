@@ -103,6 +103,17 @@
 - Molly's Game
 - Citizen Kane and Mank duo.
 - Pan (2015)
+- Can You Ever Forgive Me?
+- The Man Who Sold His Skin 
+- Better Days (2019)
+- The Menu
+- Tampopo
+- The Rider
+- Byzantium
+- Cidade de Deus
+- Entergalactic (animation)
+- The Quiet Girl
+- Sissy 
 
 ## Previous Movie Nights
 - Old Guard (2022-04-07)
