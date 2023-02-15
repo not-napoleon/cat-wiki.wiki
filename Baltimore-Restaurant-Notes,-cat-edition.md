@@ -112,6 +112,9 @@ N: cute ambiance, K did not like the food. being sold.
 ### Dutch Courage:
 Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
 
+### San Pablo Street Tacos:
+Y: good tacos! could use a 2nd tortilla, especially in the veggie tacos. birria is yummy. red sauce is spicy and good. guac great, chips a bit too salty. i dont think they make their own tortillas? K not super into the chicken tacos, a bit understuffed, and nothing to write home about, but pork and chorizo were good. beans a bit salty but it worked as a whole. mexican chocolate is nice, sweet, smooth. not very complex. 
+
 ## Towson:
 
 ### New Generation Hot Pot:
