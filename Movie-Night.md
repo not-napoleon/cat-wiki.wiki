@@ -102,14 +102,17 @@
 - Once (2007)
 - Persepolis (2007)
 - Philomena
+- Possessor (2020)
 - Molly's Game
 - Citizen Kane and Mank duo.
 - Pan (2015)
+- Strange Little Cat
 - Can You Ever Forgive Me?
 - The Man Who Sold His Skin 
 - Better Days (2019)
 - The Menu
 - Tampopo
+- Azor
 - The Rider
 - Byzantium
 - Cidade de Deus
