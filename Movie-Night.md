@@ -50,6 +50,7 @@
 - Only Lovers Left Alive
 - Orlando 
 - Protégé
+- Woman King
 - Ratatouille  
 - Secret of Kells
 - Seven Psychopaths 
