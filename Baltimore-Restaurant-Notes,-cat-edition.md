@@ -70,7 +70,13 @@ Y!: everything is delicious
 ## Pizza
 
 ### Noonas:
-Y: the winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
+Y: A Winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
+
+Y: Birroteca: great space, music, pizza--crust is firma nd thick and strong enough to hold up a lot of toppings. good beers.  (duck fig pizza is in fact too much richness for us)
+
+Y: Paulie Gees Hampden: very good. not much cheese, NY style, high quality. quite thin crust. droopy crust, maybe wont hold toppings well. no delivery. (hidden) back room bar. cute industrial building, warm and nice.
+
+M: Ribaldi: only okay. too crispy crust; mostly acceptable. sauce isnt outstanding, but not offensive. respectable garlic knots. tiramisu was frozen and not great.
 
 ## Japanese:
 
