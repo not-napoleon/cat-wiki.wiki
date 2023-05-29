@@ -65,7 +65,10 @@ Y: Great!
 Y: Delicious! 
 
 ### Zaatar:
-Y!: everything is delicious 
+Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for extra. 
+
+### Maiwand Grill
+Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good. 
 
 ## Pizza
 
