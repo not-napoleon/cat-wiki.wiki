@@ -47,6 +47,9 @@ N: sir fries were burnt, not enough flavor,  nothing was spicy.
 ### Thai Restaurant:
 Y: simple and good!
 
+### Be More Thai:
+N: expensive, small portions, but tasty. has crying tiger!
+
 ## Indian & Middle Eastern & Mediterranean:
 
 ### Kohinoor:
