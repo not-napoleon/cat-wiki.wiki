@@ -48,7 +48,7 @@ N: sir fries were burnt, not enough flavor,  nothing was spicy.
 Y: simple and good!
 
 ### Be More Thai:
-N: expensive, small portions, but tasty. has crying tiger!
+N: expensive, small portions, but tasty. Has crying tiger! Mark says everything too much sugar. Not impressed.
 
 ## Indian & Middle Eastern & Mediterranean:
 
