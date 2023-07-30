@@ -71,7 +71,10 @@ Y: Delicious!
 Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for extra. 
 
 ### Maiwand Grill
-Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good. 
+Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good.
+
+## Peruvian 
+chicken rico harbor location: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything kt wanted. too simple. 
 
 ## Pizza
 
