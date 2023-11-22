@@ -26,11 +26,14 @@ Offers dim sum experience on weekends!
 
 ## Thai:
 
+### Thai Street: street style, in broadway market. 
+
 ### Thai Arroy: 
 Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
 
 ### Mayuree Thai Tavern: 
-Y: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. K liked Tom yum and Tom gha. Panang chicken 8/31/22 was not great, way too much peanut flavor, no complexity.  
+Y/M: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. K liked Tom yum and Tom gha. Panang chicken 8/31/22 was not great, way too much peanut flavor, no complexity.  
+larb yum. Papaya salad yum.  Chicken special 3 flavor okay, Mark likes.  Krakow disappointed.  So far nothing super spicy, but OK. Drunken noodles nice tingle, spicy and yum.  Unexpected red rice yum.  
 
 ### MoMo Thai & catering: 
 Y: yummy vendor! found at farmers markets. maybe do catering sometime?
@@ -45,7 +48,7 @@ M: decent, tasty, bit too small portions. sauces small amount too sweet--we aske
 N: sir fries were burnt, not enough flavor,  nothing was spicy. 
 
 ### Thai Restaurant:
-Y: simple and good!
+Y: simple and good! drunken noodles yum. 
 
 ### Be More Thai:
 N: expensive, small portions, but tasty. Has crying tiger! Mark says everything too much sugar. Not impressed.
