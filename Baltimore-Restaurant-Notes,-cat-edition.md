@@ -26,7 +26,7 @@ Offers dim sum experience on weekends!
 
 ## Thai:
 
-### Thai Street: street style, in broadway market. 
+### Thai Street: smaller entrees, all very delicious. drunken noodles esp. ~street style, in broadway market. 
 
 ### Thai Arroy: 
 Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
