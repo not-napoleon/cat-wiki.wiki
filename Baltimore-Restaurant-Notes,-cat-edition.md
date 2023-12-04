@@ -85,9 +85,6 @@ Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for ex
 ### Maiwand Grill
 Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good.
 
-### Peruvian 
-M: chicken rico harbor location now called poyoteca: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything KT wanted. too simple. but still yummy!
-
 ## Pizza
 
 ### Noonas:
@@ -113,12 +110,6 @@ M: try again in future, promising but not blown away.
 ### Kajiken:
 Y: fun and yummy.
 
-###Toki Tako:
-Y: fun korean fusion place in Rotunda!
-
-### poblano Mexican halal grill.  
-Y: Fusion.  Good.  Spicy! Rice not impressive. 
-
 ## Baltimore Institutions
 
 ### Abbey Burger:
@@ -130,11 +121,17 @@ Y: not amazingly cheap, but really delicious. Has (used to be) hard to find birr
 ### Taqueria la Patrona:
 Y: very yummy. ~14.50 for 4 chicken [very good!] tacos (biria good as well, steak less impressive, burrito yummy). fried plantains also caramel-y and delicious [get at least 2 orders].  
 
+### Toki Tako:
+Y: fun korean fusion place in Rotunda!
+
 ### Ekiben:
 Y: delicious, somewhat greasy. eat quickly. broccoli is so delicious. 
 
 ### Rocket to Venus in Hampden:
 M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT mid on burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
+
+### Poblano Mexican halal grill.  
+Y: Fusion.  Good.  Spicy! Rice not impressive. 
 
 ### Golden West:
 Y: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
@@ -146,21 +143,28 @@ Y: small sizes, but delicious Afghan food! bread also yummy.
 Y: hard to get a table, so get there early or prepare to wait and have a drink at WC Harlans (no food), but really delicious.
  
 ### Annabel Lee tavern:
-N: cute ambiance, K did not like the food. being sold. 
+N: cute ambiance, K did not like the food. being sold. [closed]
+
+### Peruvian 
+M: chicken rico harbor location now called poyoteca: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything KT wanted. too simple. but still yummy!
 
 ### Dutch Courage:
 Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
 
 ### San Pablo Street Tacos:
-Y: good tacos! could use a 2nd tortilla, especially in the veggie tacos. birria is yummy. red sauce is spicy and good. guac great, chips a bit too salty. i dont think they make their own tortillas? K not super into the chicken tacos, a bit understuffed, and nothing to write home about, but pork and chorizo were good. beans a bit salty but it worked as a whole. mexican chocolate is nice, sweet, smooth. not very complex. 
+Y: good tacos! could use a 2nd tortilla, especially in the veggie tacos. birria is yummy. red sauce is spicy and good. guac great, chips a bit too salty. i dont think they make their own tortillas? K not super into the chicken tacos, a bit understuffed, and nothing to write home about, but pork and chorizo were good. beans a bit salty but it worked as a whole. mexican chocolate is nice, sweet, smooth. not very complex.
+
+### Karellas:
+Y: hole in wall, casual, authentic Greek food! 
 
 ## Towson:
 
 ### New Generation Hot Pot:
 Y: so so good! And easy for everyone to enjoy. 
 
-### El Gran Pollo:
+### El Gran Pollo Peruvian:
 Y: all sauces good, green especially. yuca and plantains delicious. de-boned chicken is not as good as the whole chickens. 
+
 
 ## Ellicott City & Catonsville:
 
@@ -177,8 +181,6 @@ M: not K's favorite.
 ### Cake Wala: 
 Y: tried the black forest cake--it was nice!
 
-### Karellas:
-Y: hole in wall, casual, authentic Greek food!
 
 ## Future thoughts
 - Greektown: samos, ikaros, estiatoro plaka (bakery and fancy rest, KT likes), zorba, pupuseria, 
