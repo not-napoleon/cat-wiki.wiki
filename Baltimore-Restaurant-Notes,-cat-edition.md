@@ -53,6 +53,9 @@ Y: simple and good! drunken noodles yum.
 ### Be More Thai:
 N: expensive, small portions, but tasty. Has crying tiger! Mark says everything too much sugar. Not impressed.
 
+### Thai Street:
+M: KT liked, though not huge portions. Mark was okay with it but not blown away. 
+
 ## Indian & Middle Eastern & Mediterranean:
 
 ### Kohinoor:
@@ -64,8 +67,14 @@ Y: Very good! also awesome people.
 ### Kebap Kuizine:
 Y: Delicious--the bread was obsessive levels of good! Rice and main dishes all very delicious as well, though M was not as impressed with the hummus, eggplant dip, and spinach dip as he wanted to be. 
 
+### Mediterranean Wrap:
+Y: very delicious, not huge menu.
+
+### Kumari:
+Y: delicious! 
+
 ### Nepal House: 
-Y: Great! 
+Y: Great!  [in 2023 KT had a middling experience =\ ]
 
 ### Kabul Fresh Grill:
 Y: Delicious! 
@@ -76,8 +85,8 @@ Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for ex
 ### Maiwand Grill
 Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good.
 
-## Peruvian 
-chicken rico harbor location: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything kt wanted. too simple. 
+### Peruvian 
+M: chicken rico harbor location now called poyoteca: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything KT wanted. too simple. but still yummy!
 
 ## Pizza
 
@@ -98,6 +107,15 @@ M: good. perhaps better not as delivery?
 ### Minato Sushi bar:
 M: good! want to try in person as well. 
 
+### Toki Underground:
+M: try again in future, promising but not blown away.
+
+### Kajiken:
+Y: fun and yummy.
+
+###Toki Tako:
+Y: fun korean fusion place in Rotunda!
+
 ### poblano Mexican halal grill.  
 Y: Fusion.  Good.  Spicy! Rice not impressive. 
 
@@ -109,11 +127,14 @@ Y: Great variety of burgers! Special sauce is horseradish and nice.  Maybe ask l
 ### Papi's Tacos: 
 Y: not amazingly cheap, but really delicious. Has (used to be) hard to find birria tacos!
 
+### Taqueria la Patrona:
+Y: very yummy. ~14.50 for 4 chicken [very good!] tacos (biria good as well, steak less impressive, burrito yummy). fried plantains also caramel-y and delicious [get at least 2 orders].  
+
 ### Ekiben:
-Y: delicious, somewhat greasy. eat quickly.
+Y: delicious, somewhat greasy. eat quickly. broccoli is so delicious. 
 
 ### Rocket to Venus in Hampden:
-M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT unimpressed with burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
+M: fun atmosphere, don't ask too much of the menu, and you will have a good time. 2022: KT mid on burger and fries oily/ soft/ not delicious.  Fried pickles were nice. 
 
 ### Golden West:
 Y: nice place, green burger is K's fav. sweet potato fries are good, but ask for no salt (bring own rosemary?). garlic fries sometimes way too oily. housemade impossible blueberry sage vegan sausage is yum.
@@ -156,8 +177,11 @@ M: not K's favorite.
 ### Cake Wala: 
 Y: tried the black forest cake--it was nice!
 
+### Karellas:
+Y: hole in wall, casual, authentic Greek food!
+
 ## Future thoughts
--  Thai Street
+- Greektown: samos, ikaros, estiatoro plaka (bakery and fancy rest, KT likes), zorba, pupuseria, 
 -  inca chicken
 -  sajoma
 -  shoyou
