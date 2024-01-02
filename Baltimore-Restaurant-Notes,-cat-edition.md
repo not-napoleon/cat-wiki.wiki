@@ -110,6 +110,9 @@ M: try again in future, promising but not blown away.
 ### Kajiken:
 Y: fun and yummy.
 
+### Sakura Cafe II:
+M: Decent. Nothing stand out. Nothing is spicy, even if labeled as such. Un-complex sauces in things like Gen Tso. But still tasty. Relatively large sized portions. Spicy yellowtail was K fav roll of the usual suspects.
+
 ## Baltimore Institutions
 
 ### Abbey Burger:
