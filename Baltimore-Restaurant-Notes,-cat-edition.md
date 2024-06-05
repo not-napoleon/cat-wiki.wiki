@@ -28,8 +28,6 @@ Offers dim sum experience on weekends!
 
 ### Thai Street: smaller entrees, all very delicious. drunken noodles esp. ~street style, in broadway market. 
 
-### Thai Arroy: 
-Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
 
 ### Mayuree Thai Tavern: 
 Y/M: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. K liked Tom yum and Tom gha. Panang chicken 8/31/22 was not great, way too much peanut flavor, no complexity.  
@@ -146,10 +144,10 @@ Y: small sizes, but delicious Afghan food! bread also yummy.
 Y: hard to get a table, so get there early or prepare to wait and have a drink at WC Harlans (no food), but really delicious.
  
 ### Annabel Lee tavern:
-N: cute ambiance, K did not like the food. being sold. [closed]
+N: cute ambiance, K did not like the food. being sold. [closed; reopened new management??]
 
 ### Peruvian 
-M: chicken rico harbor location now called poyoteca: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything KT wanted. too simple. but still yummy!
+M: chicken rico harbor location now called poyoteca: yummy except sauces could be better (spicy green could have more depth and yellow mayo could be less mayo) and sweet potatoes were floppy (10 mins drive). arroz chaufa not everything KT wanted. too simple. but still yummy! (but find better sauces)
 
 ### Dutch Courage:
 Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan of the tea party gin drink. usually drinks here are great though!
@@ -158,7 +156,7 @@ Y: pho beef dip was not bad. would be better w cilantro vs basil. K wasnt a fan 
 Y: good tacos! could use a 2nd tortilla, especially in the veggie tacos. birria is yummy. red sauce is spicy and good. guac great, chips a bit too salty. i dont think they make their own tortillas? K not super into the chicken tacos, a bit understuffed, and nothing to write home about, but pork and chorizo were good. beans a bit salty but it worked as a whole. mexican chocolate is nice, sweet, smooth. not very complex.
 
 ### Karellas:
-Y: hole in wall, casual, authentic Greek food! 
+Y: hole in wall, casual, authentic Greek food! yum!
 
 ## Towson:
 
@@ -186,7 +184,7 @@ Y: tried the black forest cake--it was nice!
 
 
 ## Future thoughts
-- Greektown: samos, ikaros, estiatoro plaka (bakery and fancy rest, KT likes), zorba, pupuseria, 
+- Greektown: samos (good), ikaros, estiatoro plaka (bakery and fancy rest, KT likes, gorgeous sparkling orange wine sometimes), zorba, pupuseria, 
 -  inca chicken
 -  sajoma
 -  shoyou
@@ -205,17 +203,16 @@ Y: tried the black forest cake--it was nice!
 -  Guildford hall brewery
 -  Alma cocina latina
 -  food market [hampden]
--  bluebird cocktail room
+-  bluebird cocktail room (fun! dark! weird ice charges)
 -  le comptoir du vin
--  Pariah  brewery
 -  Union brewery
 -  Waverly brewery
 -  Nepenthe
--  samos [cash only]
--  Be One Korean bbq
--  Peabody Heights
+-  Samos [cash only]: good!
+-  Be One Korean bbq: not bad. 
+-  Peabody Heights: rare dark beers are good! arcades best!
 -  Good Neighbor: heard good things, wish to go. 
--  Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money.
+-  Ni Hao Baltimore: wish to go one day; heard good things, prepare to spend a lot of money. (went before a restructuring. enjoyed!)
 -  Horus Cafe
 -  king of koshary
 -  hey daddies jamaican https://www.heydaddys.com/ 
@@ -223,10 +220,10 @@ Y: tried the black forest cake--it was nice!
 -  koshary corner [columbia]
 -  gunther & co [fancy]
 -  cosima [fancy]
--  chachis chicken in faddensonen [from clavel]
+-  chachis chicken in faddensonen [from clavel] (yum, limited, hunger is the best sauce)
 -  silver queen (high quality diner, make reservations)
 -  water for chocolate [signature experience suggested]
--  blacksauce kitchen
+-  blacksauce kitchen [enjoyed take out before]
 -  sally o (elevated comfort food)
 -  foraged [hyperseasonal, tiny plates]
 -  puerto 511
@@ -240,3 +237,6 @@ Ellicott City:
 -  Lotte Plaza food courts
 -  Iron Age 
 -  New hot pot and korean bbq in H Mart location.
+
+CLOSED. ### Thai Arroy: 
+Y： Very delicious! Has mock duck. all the dishes have their own distinct flavors. drunken noodles, v good, maybe next time ask for vegetables in (has a lot of egg). mr green is earthy and yum.
