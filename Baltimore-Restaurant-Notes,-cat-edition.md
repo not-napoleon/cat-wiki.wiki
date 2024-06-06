@@ -28,8 +28,13 @@ Offers dim sum experience on weekends!
 
 ### Thai Street: smaller entrees, all very delicious. drunken noodles esp. ~street style, in broadway market. 
 
+### Bodhi Corner in hampden is highly suggested [has mock duck] by many including Tessa and Maeve. 
 
-### Mayuree Thai Tavern: 
+### The Data: Fells Point: many good reviews. 
+
+### MyThaiGo: good reviews. 
+
+### Mayuree Thai Tavern in Patterson area: 
 Y/M: we enjoyed it! Had 3 flavor chicken, Larb Gai, Pad Krapow, drunken noodles, Panang Curry Bowl. K liked Tom yum and Tom gha. Panang chicken 8/31/22 was not great, way too much peanut flavor, no complexity.  
 larb yum. Papaya salad yum.  Chicken special 3 flavor okay, Mark likes.  Krakow disappointed.  So far nothing super spicy, but OK. Drunken noodles nice tingle, spicy and yum.  Unexpected red rice yum.  
 
@@ -46,13 +51,15 @@ M: decent, tasty, bit too small portions. sauces small amount too sweet--we aske
 N: sir fries were burnt, not enough flavor,  nothing was spicy. 
 
 ### Thai Restaurant:
-Y: simple and good! drunken noodles yum. 
+Y: simple and good! drunken noodles yum. [looking for new building]
 
 ### Be More Thai:
 N: expensive, small portions, but tasty. Has crying tiger! Mark says everything too much sugar. Not impressed.
 
 ### Thai Street:
 M: KT liked, though not huge portions. Mark was okay with it but not blown away. 
+
+### Charming Elephant (Laotian): good reviews! try soon!
 
 ## Indian & Middle Eastern & Mediterranean:
 
