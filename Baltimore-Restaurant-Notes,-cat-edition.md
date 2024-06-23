@@ -92,7 +92,7 @@ Y!: everything is delicious, bread especially good! chickpeas are spicy. good pr
 
 ## Pizza
 
-Viccino's: close by!
+Y: Viccino's: ask for well done. basic, but good and NY adjacent! good crust, nice sauce. close by! when i put garlic on the form, unclear what happened if anything.
 
 Y: Birroteca: great space, music, pizza--crust is firm and thick and strong enough to hold up a lot of toppings. good beers.  (duck fig pizza is in fact too much richness for us)
 
