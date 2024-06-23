@@ -92,14 +92,21 @@ Y!: everything is delicious, bread especially good! chickpeas are spicy. good pr
 
 ## Pizza
 
-### Noonas:
-Y: A Winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. 
+Viccino's: close by!
 
-Y: Birroteca: great space, music, pizza--crust is firma nd thick and strong enough to hold up a lot of toppings. good beers.  (duck fig pizza is in fact too much richness for us)
+Y: Birroteca: great space, music, pizza--crust is firm and thick and strong enough to hold up a lot of toppings. good beers.  (duck fig pizza is in fact too much richness for us)
 
 Y: Paulie Gees Hampden: very good. not much cheese, NY style, high quality. quite thin crust. droopy crust, maybe wont hold toppings well. no delivery. (hidden) back room bar. cute industrial building, warm and nice.
 
-M: Ribaldi: only okay. too crispy crust; mostly acceptable. sauce isnt outstanding, but not offensive. respectable garlic knots. tiramisu was frozen and not great.
+M: Ribaldi: only okay. too crispy crust; mostly acceptable. sauce isn't outstanding, but not offensive. respectable garlic knots. tiramisu was frozen, and not great.
+
+M: Kechy: Mid, no socks were blown off. 
+
+N: Zella's: tried thin crust, but boring, not actually thin, and cheese and sauce also unimpressive. 
+
+N: Homeslyce: got worse. way too oily. sandwiches are said to be good!
+
+Y: Noonas: A Winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. (sadly this is no longer the case after new owners)
 
 ## Japanese:
 
@@ -148,7 +155,7 @@ Y: nice place, green burger is K's fav. sweet potato fries are good, but ask for
 Y: small sizes, but delicious Afghan food! bread also yummy.
 
 ### Clavel:
-Y: hard to get a table, so get there early or prepare to wait and have a drink at WC Harlans (no food), but really delicious.
+Y: hard to get a table, so get there early or prepare to wait and have a drink at WC Harlans (no food), but really delicious; also loud (bring Loops?).
  
 ### Annabel Lee tavern:
 N: cute ambiance, K did not like the food. being sold. [closed; reopened new management??]
