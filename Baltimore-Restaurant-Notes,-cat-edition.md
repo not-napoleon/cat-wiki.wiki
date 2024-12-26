@@ -85,7 +85,7 @@ Y: Great!  [in 2023 KT had a middling experience =\ ]
 Y: Delicious! 
 
 ### Zaatar:
-Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for extra. 
+Y!: everything is delicious, lamb kebabs especially good. grilled veg ask for extra. mixed grill, fries, ali baba bread all amazing. 
 
 ### Maiwand Grill
 Y!: everything is delicious, bread especially good! chickpeas are spicy. good pricing. cheaper falafel side is exactly the same as less cheap side. lamb kebab not as amazing as other places, all chicken seem really good.
