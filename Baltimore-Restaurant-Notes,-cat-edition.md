@@ -66,6 +66,10 @@ M: KT liked, though not huge portions. Mark was okay with it but not blown away.
 ### Kohinoor:
 Y: quite delicious. good naan and pasanda.
 
+### Everest Spice Bar:
+
+Y: very nice. go in person to try cocktails! great naan. bryani is delicious. lamb not stand out. chicken tikka is good. 
+
 ### Helmand:
 Y: Very good! also awesome people.
 
@@ -92,7 +96,7 @@ Y!: everything is delicious, bread especially good! chickpeas are spicy. good pr
 
 ## Pizza
 
-Y: Viccino's: ask for well done. basic, but good and NY adjacent! good crust, nice sauce. close by! when i put garlic on the form, unclear what happened if anything.
+Y: Viccino's: ask for well done. basic, but good and NY adjacent! good crust, nice sauce. close by! when i put garlic on the form, unclear what happened if anything. mozzarella sticks are good ! 
 
 Y: Birroteca: great space, music, pizza--crust is firm and thick and strong enough to hold up a lot of toppings. good beers.  (duck fig pizza is in fact too much richness for us)
 
@@ -107,6 +111,8 @@ N: Zella's: tried thin crust, but boring, not actually thin, and cheese and sauc
 N: Homeslyce: got worse. way too oily. sandwiches are said to be good!
 
 Y: Noonas: A Winner! good sauce, crust (excellent crust!), toppings. the mushrooms are fantastic. (sadly this is no longer the case after new owners)
+
+M: Angelis: not bad but not spectacular. 
 
 ## Japanese:
 
