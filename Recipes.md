@@ -1,5 +1,18 @@
 # Recipes
 
+## Barley Soup
+* cup barley [allow to sit in the melted stock while doing everything else]
+* 3 carrots, large [add to roasting pan at beginning]
+* 3 celery stalks [add to roasting pan at 20 mins left]
+* greens, roughly chopped [stems can be added at the same time as barley, or 20 mins later; tops add when serving (if delicate, if kale, earlier and skip stems!)]
+* kohrabi, peel any thick skin pieces, cut into chunks, roast about 40 mins at 400F w convection [toss with olive oil and salt, pepper, hot pepper first]
+* cumin, coriander, za'ataar, etc. 
+* homemade, rich stock [turkey was used originally]
+* 2 onions, chopped roughly
+ 
+Saute onions in olive oil and butter while carrots, kohlrabi, and eventually celery roast in oven. Add roasted veg. Add spices. Add stock [if home made and concentrated, add at least double in water. You will eventually need ~9 cups liquid total, but can add as barley cooks] and barley. Boil or simmer until barley is the chewiness you like [~40 mins]. Throughout the barley cooking process, feel free to add spices in layers, also the stems of delicate greens. Add chopped greens, if delicate, before serving. Can add lentils or beans. 
+
+
 ## Vegan Corn Chowder
 * 4-5 cups fresh sweet corn
 * 4 cups potatoes (Yukon Golds ideally)
